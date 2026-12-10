@@ -2,7 +2,7 @@
   "slug": "agent-prompt-vault",
   "name": "Agent Prompt Vault",
   "kind": "agent",
-  "description": "Seal versioned agent instructions and prompt provenance into a compact manifest.",
+  "description": "Static browser tool that turns key: value lines about an agent's prompt (name, version, provenance) into a SHA-256 hashed JSON manifest with a byte meter against Solana's 4,096-byte v1 limit. It hashes and records; it does not encrypt or store prompts.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

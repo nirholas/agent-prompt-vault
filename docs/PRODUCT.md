@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Seal versioned agent instructions and prompt provenance into a compact manifest.
+Turn `key: value` lines about an agent's prompt (name, version, provenance) into a hashed JSON manifest and show how it sizes against the 4,096-byte Solana transaction v1 limit. The hash is the seal; nothing is encrypted.
 
 ## User flow
 

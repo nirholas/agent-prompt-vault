@@ -1,17 +1,15 @@
 # agent-prompt-vault
 
-> Seal versioned agent instructions and prompt provenance into a compact manifest.
+> Static browser tool that turns key: value lines about an agent's prompt (name, version, provenance) into a SHA-256 hashed JSON manifest with a byte meter against Solana's 4,096-byte v1 limit. It hashes and records; it does not encrypt or store prompts.
 
 agent-prompt-vault is an open-source repository by nirholas, part of the three.ws ecosystem.
 
 ## Docs
 
 - [README](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/README.md): install, usage and reference
-- [Why this exists](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/README.md#why-this-exists)
-- [Working features](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/README.md#working-features)
-- [Status](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/README.md#status)
-- [Run](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/README.md#run)
-- [Transaction v1 rules](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/README.md#transaction-v1-rules)
+- [What it does](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/README.md#what-it-does)
+- [Run locally](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/README.md#run-locally)
+- [FAQ](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/README.md#faq)
 - [License](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/README.md#license)
 - [AGENTS.md](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/AGENTS.md): guidance for coding agents
 - [Full text for LLMs](https://github.com/nirholas/agent-prompt-vault/blob/HEAD/llms-full.txt): the README inlined
@@ -21,6 +19,6 @@ agent-prompt-vault is an open-source repository by nirholas, part of the three.w
 - [Source](https://github.com/nirholas/agent-prompt-vault)
 - [Issues](https://github.com/nirholas/agent-prompt-vault/issues)
 - [Discussions](https://github.com/nirholas/agent-prompt-vault/discussions)
-- [Homepage](https://three.ws)
+- [Live tool](https://nirholas.github.io/agent-prompt-vault/)
 - [three.ws](https://three.ws): the platform this is part of
 - [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)

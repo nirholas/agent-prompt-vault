@@ -1,6 +1,28 @@
 {
   "name": "agent-prompt-vault",
   "version": "0.1.0",
+  "description": "Static browser tool that turns key: value lines about an agent's prompt (name, version, provenance) into a SHA-256 hashed JSON manifest with a byte meter against Solana's 4,096-byte v1 limit. It hashes and records; it does not encrypt or store prompts.",
+  "keywords": [
+    "ai-agents",
+    "prompt-engineering",
+    "provenance",
+    "sha256",
+    "json",
+    "solana",
+    "transaction-v1",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/agent-prompt-vault/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/agent-prompt-vault.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/agent-prompt-vault/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

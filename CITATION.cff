@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "agent-prompt-vault"
-abstract: "Seal versioned agent instructions and prompt provenance into a compact manifest."
+abstract: "Static browser tool that turns key: value lines about an agent's prompt (name, version, provenance) into a SHA-256 hashed JSON manifest with a byte meter against Solana's 4,096-byte v1 limit. It hashes and records; it does not encrypt or store prompts."
 repository-code: "https://github.com/nirholas/agent-prompt-vault"
-url: "https://three.ws"
+url: "https://nirholas.github.io/agent-prompt-vault/"
 authors:
   - name: three.ws
     website: "https://three.ws"
